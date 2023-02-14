@@ -1,13 +1,12 @@
 # Rademacher complexity
-# Rademacher complexity
 
 Let $F=\\{f: x \rightarrow \mathbb{R}\\}$ and $s=\\{(x_i, y_i)\\}_{i-1}^{m} \sim D^m$
 
 We assume $\sigma_i$ = $\\{1,-1\\}$ with equal probability.
  
-Rademacher complexity is $\hat{\mathbb{R}}_s(F)$ = $\underset{\sigma}{E}$$[\sup _{f \in F}$
+Rademacher complexity is $\hat{\mathbb{R}}_s(F)$ = $\underset{\sigma}{E}$ $[\sup _{f \in F}$ $\frac{1}{m}$
 
-$\frac{1}{m}$ $\sum_{i=1}^{m}$ $r f(x_i)]$
+$ \sum_{i=1}$ $r f(x_i)]$
 
 
 Definition for a set of vectors $A \subseteq \mathbb{R}^m$, and
