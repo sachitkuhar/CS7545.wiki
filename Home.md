@@ -1,5 +1,19 @@
 # Rademacher complexity
-![Screen Shot 2023-02-07 at 7 49 05 PM](https://user-images.githubusercontent.com/27565537/217400403-11b03b01-d87d-4bee-8c0f-75d6e91c0c08.png)
+# Rademacher complexity
+
+Let $F=\{f: x \rightarrow \mathbb{R}\}$ and
+$s=\left\{\left(x_i, y_i\right)\right\}_{i-1}^m \sim D^m$\
+We assume $\sigma_i= \begin{cases}1 & wp=1/2 \\
+-1 & wp=-1 / 2\end{cases}$\
+Rademacher complexity is
+$\hat{\mathbb{R}}_s(F)=\underset{\sigma}{E}\left[\sup _{f \in F} \frac{1}{m} \sum_{i=1}^m r f\left(x_i\right)\right]$\
+Definition for a set of vectors $A \subseteq \mathbb{R}^m$, and
+$a=\left(a_1, a_2, \ldots, a_m\right)$.\
+The Rademacher complexity of $A$ is:
+$R(A)=\underset{\sigma}{E}\left[\sup _{a \in A} \frac{1}{m} \sum_{i=1}^m \sigma_i a_i\right]$\
+We could set
+$A=\left\{\left(f\left(x_1\right), \ldots, f\left(x_m\right)\right), f \in F\right\}$\
+
 
 # Why Rademacher complexity?
 ![Screen Shot 2023-02-07 at 8 01 19 PM](https://user-images.githubusercontent.com/27565537/217401901-6411c480-d36f-4c59-8a08-ce49b8e45775.png)
