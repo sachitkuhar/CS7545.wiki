@@ -1,12 +1,15 @@
 # Rademacher complexity
 # Rademacher complexity
 
-Let $F=\{f: x \rightarrow \mathbb{R}\}$ and
-$s=\left\{\left(x_i, y_i\right)\right\}_{i-1}^m \sim D^m$\
-We assume $\sigma_i= \begin{cases}1 & wp=1/2 \\
--1 & wp=-1 / 2\end{cases}$\
-Rademacher complexity is
-$\hat{\mathbb{R}}_s(F)=\underset{\sigma}{E}\left[\sup _{f \in F} \frac{1}{m} \sum_{i=1}^m r f\left(x_i\right)\right]$\
+Let $F=\\{f: x \rightarrow \mathbb{R}\\}$ and $s=\\{(x_i, y_i)\\}_{i-1}^{m} \sim D^m$
+
+We assume $\sigma_i$ = $\\{1,-1\\}$ with equal probability.
+ 
+Rademacher complexity is $\hat{\mathbb{R}}_s(F)$ = $\underset{\sigma}{E}$$[\sup _{f \in F}$
+
+$\frac{1}{m}$ $\sum_{i=1}^{m}$ $r f(x_i)]$
+
+
 Definition for a set of vectors $A \subseteq \mathbb{R}^m$, and
 $a=\left(a_1, a_2, \ldots, a_m\right)$.\
 The Rademacher complexity of $A$ is:
